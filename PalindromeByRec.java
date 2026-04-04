@@ -1,7 +1,7 @@
 class PalindromeByRec{
 
 	static int approve(int num){
-
+		// that return numbers of digit in number
 		return (int)(Math.log10(num)) + 1;
 	}
 
